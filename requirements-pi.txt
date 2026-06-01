@@ -1,0 +1,5 @@
+ncnn
+opencv-python
+numpy
+# picamera2: install via apt, not pip:
+#   sudo apt install -y python3-picamera2
